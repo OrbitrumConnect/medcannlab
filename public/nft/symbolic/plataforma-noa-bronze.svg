@@ -1,0 +1,73 @@
+<!-- NFT Simbólico: Plataforma Nôa Bronze -->
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bronzeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#cd7f32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b4513;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bgGradient)" rx="20"/>
+  
+  <!-- Bronze frame -->
+  <rect x="20" y="20" width="360" height="360" fill="none" stroke="url(#bronzeGradient)" stroke-width="8" rx="15"/>
+  
+  <!-- Central circle -->
+  <circle cx="200" cy="200" r="120" fill="url(#bronzeGradient)" opacity="0.2" stroke="url(#bronzeGradient)" stroke-width="4"/>
+  
+  <!-- Temple/Platform symbol -->
+  <g transform="translate(200, 200)">
+    <!-- Base platform -->
+    <rect x="-60" y="40" width="120" height="20" fill="url(#bronzeGradient)" rx="4"/>
+    
+    <!-- Columns -->
+    <rect x="-50" y="-20" width="12" height="60" fill="white" opacity="0.9"/>
+    <rect x="-20" y="-20" width="12" height="60" fill="white" opacity="0.9"/>
+    <rect x="10" y="-20" width="12" height="60" fill="white" opacity="0.9"/>
+    <rect x="40" y="-20" width="12" height="60" fill="white" opacity="0.9"/>
+    
+    <!-- Top architrave -->
+    <rect x="-60" y="-30" width="120" height="15" fill="url(#bronzeGradient)" rx="2"/>
+    
+    <!-- Pediment (triangular top) -->
+    <path d="M -70 -30 L 0 -60 L 70 -30 Z" fill="white" opacity="0.9" stroke="url(#bronzeGradient)" stroke-width="2"/>
+    
+    <!-- Nôa symbol in pediment -->
+    <circle cx="0" cy="-45" r="8" fill="url(#bronzeGradient)"/>
+    <text x="0" y="-40" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">N</text>
+  </g>
+  
+  <!-- AI Brain symbol -->
+  <g transform="translate(120, 120)" fill="white" opacity="0.7">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="white" stroke-width="2"/>
+    <path d="M -10 -5 L -5 0 L -10 5 M 5 -5 L 10 0 L 5 5" stroke="white" stroke-width="2" fill="none"/>
+    <circle cx="-5" cy="-8" r="2" fill="white"/>
+    <circle cx="5" cy="-8" r="2" fill="white"/>
+    <circle cx="0" cy="8" r="2" fill="white"/>
+  </g>
+  
+  <!-- Bronze medal -->
+  <circle cx="320" cy="80" r="25" fill="url(#bronzeGradient)" stroke="white" stroke-width="2"/>
+  <text x="320" y="88" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="bold">🥉</text>
+  
+  <!-- Title -->
+  <text x="200" y="320" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+    Plataforma Nôa
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="200" y="345" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-size="14" font-weight="bold">
+    Ativação Bronze
+  </text>
+  
+  <!-- Footer -->
+  <text x="200" y="370" text-anchor="middle" fill="#d1d5db" font-family="Arial, sans-serif" font-size="12">
+    Selo Simbólico • IA Médica
+  </text>
+</svg>
